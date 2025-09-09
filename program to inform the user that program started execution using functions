@@ -1,0 +1,9 @@
+#include<stdio.h>
+void startExecution() {
+    printf("Program started execution.\n");
+}
+int main() {
+    startExecution();
+
+    return 0;
+}
